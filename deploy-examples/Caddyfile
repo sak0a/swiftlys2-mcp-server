@@ -1,0 +1,3 @@
+swiftlys2-mcp.yourdomain.com {
+    reverse_proxy localhost:3000
+}

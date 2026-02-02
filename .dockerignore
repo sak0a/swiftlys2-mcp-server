@@ -1,0 +1,10 @@
+node_modules
+.git
+.github
+test
+deploy-examples
+*.md
+LICENSE
+.claude
+project_topic.md
+.DS_Store

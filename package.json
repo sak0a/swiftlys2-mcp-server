@@ -1,0 +1,22 @@
+{
+  "name": "swiftlys2-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for SwiftlyS2 (CS2 plugin framework) documentation",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server-stdio.js",
+    "start:http": "node src/server-http.js",
+    "test": "node test/test-server.js"
+  },
+  "keywords": ["mcp", "swiftlys2", "cs2", "counter-strike", "documentation"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "express": "^4.21.0",
+    "jsdom": "^25.0.0",
+    "zod": "^3.24.0"
+  }
+}
