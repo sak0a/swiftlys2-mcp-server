@@ -1,0 +1,1 @@
+# swiftlys2-mcp-server
