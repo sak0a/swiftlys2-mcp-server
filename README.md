@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/sak0a-swiftlys2-mcp-server-badge.png)](https://mseep.ai/app/sak0a-swiftlys2-mcp-server)
+
 # SwiftlyS2 MCP Server
 
 MCP server that provides AI agents with access to [SwiftlyS2](https://swiftlys2.net/docs/) documentation — the CS2 (Counter-Strike 2) plugin framework. Enables AI tools like Claude to search, browse, and reference SwiftlyS2 APIs when helping you create plugins.
